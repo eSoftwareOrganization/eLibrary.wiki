@@ -1,0 +1,1 @@
+# FastBufferedOutputStream Class (eLibrary::IO)
