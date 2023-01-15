@@ -3,7 +3,7 @@
 - [Rules and Guidelines](https://github.com/ldgeng/eLibrary/wiki)
   + [Code Style](https://github.com/ldgeng/eLibrary/wiki/Standards-CodeStyle)
 - [API Documentation](https://github.com/ldgeng/eLibrary/wiki)
-  + Core
+  + [Core](https://github.com/ldgeng/eLibrary/wiki/Documentation-Core)
     - ArrayList
     - ArrayListIterator
     - Comparable
@@ -27,7 +27,7 @@
     - SingleLinkedList
     - SingleLinkedListIterator
     - String
-  + IO
+  + [IO](https://github.com/ldgeng/eLibrary/wiki/Documentation-IO)
     - AudioSegment
     - FastBufferedInputStream
     - FastBufferedOutputStream
