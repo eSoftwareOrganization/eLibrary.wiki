@@ -2,7 +2,7 @@
 - [Home](https://github.com/ldgeng/eLibrary/wiki)
 - Standards
   + [Code Style](https://github.com/ldgeng/eLibrary/wiki/Standards-CodeStyle)
-- [API Documentation](https://github.com/ldgeng/eLibrary/wiki/Documentation-API)
+- API Documentation
   + [Core](https://github.com/ldgeng/eLibrary/wiki/Documentation-Core)
     - [ArrayList](https://github.com/ldgeng/eLibrary/wiki/Documentation-ArrayList)
     - [Comparable](https://github.com/ldgeng/eLibrary/wiki/Documentation-Comparable)
