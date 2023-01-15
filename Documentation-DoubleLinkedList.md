@@ -1,0 +1,1 @@
+# DoubleLinkedList Class (eLibrary::Core)
