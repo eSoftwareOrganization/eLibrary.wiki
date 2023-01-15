@@ -21,7 +21,7 @@
     - [NtProcess](https://github.com/ldgeng/eLibrary/wiki/Documentation-NtProcess)
     - [NtService](https://github.com/ldgeng/eLibrary/wiki/Documentation-NtService)
     - [Object](https://github.com/ldgeng/eLibrary/wiki/Documentation-Object)
-    - [RedBlackTree](https://github.com/ldgeng/eLibrary/wiki/Documentation-RedBlackTree
+    - [RedBlackTree](https://github.com/ldgeng/eLibrary/wiki/Documentation-RedBlackTree)
     - [SingleLinkedList](https://github.com/ldgeng/eLibrary/wiki/Documentation-SingleLinkedList)
     - [String](https://github.com/ldgeng/eLibrary/wiki/Documentation-String)
   + [IO](https://github.com/ldgeng/eLibrary/wiki/Documentation-IO)
