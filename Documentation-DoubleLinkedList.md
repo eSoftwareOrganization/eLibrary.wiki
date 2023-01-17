@@ -1,5 +1,5 @@
 # DoubleLinkedList Class (eLibrary::Core)
-The LinkedList class provides support for discrete storage of objects
+The DoubleLinkedList class provides support for discrete storage of objects
 ## Syntax
 ```cpp
 template<typename E>
