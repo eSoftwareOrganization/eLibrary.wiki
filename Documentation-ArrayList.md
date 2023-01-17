@@ -10,13 +10,13 @@ class ArrayList final : public Object {}
 ### Variables
 > ElementCapacity
 
-Describes the maximum length of ElementContainer array
+Describes the maximum length of array
 > ElementContainer
 
 Array to place elements
 > ElementSize
 
-Describes the current length of the ElementContainer array
+Describes the current length of the array
 ## Requirements
 | Minimum Version | Headers |
 | :-----: | :----: |
