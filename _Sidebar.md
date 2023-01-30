@@ -1,7 +1,5 @@
 # eLibrary
 - [Home](https://github.com/ldgeng/eLibrary/wiki)
-- Standards
-  + [Code Style](https://github.com/ldgeng/eLibrary/wiki/Standards-CodeStyle)
 - API Documentation
   + [Core](https://github.com/ldgeng/eLibrary/wiki/Documentation-Core)
     - [ArrayList](https://github.com/ldgeng/eLibrary/wiki/Documentation-ArrayList)
