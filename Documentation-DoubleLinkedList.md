@@ -11,6 +11,9 @@ class DoubleLinkedList final : public Object {}
 > NodeHead
 
 The head node of the linked list
+> NodeSize
+
+Describes the size of the list
 > NodeTail
 
 The tail node of the linked list
